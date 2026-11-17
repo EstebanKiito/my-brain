@@ -28,6 +28,15 @@ En la formulación con conjuntos es equivalente: si $A \subseteq \mathbb{N}$, $0
 > [!warning] La dirección importa
 > La demostración se arma desde la HI hacia la tesis. No se puede partir de lo que se quiere probar ($P(n+1)$) y "llegar a algo verdadero".
 
+La imagen clásica es una fila infinita de fichas de dominó: el caso base empuja la primera ficha y el paso inductivo asegura que cada ficha que cae derriba a la siguiente. Ninguna de las dos condiciones basta sola.
+
+![Fichas de dominó numeradas, la k-ésima derriba a la (k+1)-ésima](adjuntos/Fichas%20de%20domin%C3%B3%20que%20caen%20en%20cadena.png)
+
+> [!example]- Transcripción de la imagen
+> - Cuatro fichas de dominó paradas, numeradas $1$ a $4$, seguidas de puntos suspensivos.
+> - A la derecha, la ficha $k$ ya inclinada (flecha curva) empuja a la ficha $k+1$.
+> - Se lee: $P(n)$ = «la ficha $n$ cae». El caso base es que cae la ficha $1$; el paso inductivo es que si cae la $k$, cae la $k+1$.
+
 ## Ejemplo: suma de los primeros naturales
 
 Se quiere probar $\displaystyle\sum_{i=0}^{n} i = \frac{n(n+1)}{2}$.
@@ -52,6 +61,23 @@ Hay propiedades falsas para los primeros naturales que se vuelven ciertas desde 
 $$(n+1)! = n!\,(n+1) > 2^n (n+1) \ge 2^n \cdot 5 > 2^{n+1}.$$
 
 La primera desigualdad usa la HI; la segunda usa $n + 1 \ge 5$; la última, $5 > 2$.
+
+## Ejemplo geométrico: tableros con trominos
+
+Un **tromino** es una pieza en forma de L formada por tres cuadrados. Se afirma que, para todo $k \ge 1$, si se quita un cuadrado cualquiera de un tablero de $2^k \times 2^k$, el resto se cubre exactamente con trominos.
+
+- **CB** ($k = 1$): un tablero de $2 \times 2$ sin un cuadrado es justo una L.
+- **HI:** vale para tableros de $2^k \times 2^k$ con un cuadrado quitado.
+- **TI:** un tablero de $2^{k+1} \times 2^{k+1}$ se divide en cuatro cuadrantes de $2^k \times 2^k$. El cuadrado quitado cae en uno de ellos. Se pone un tromino en el centro del tablero, que cubre un cuadrado de cada uno de los otros tres cuadrantes. Ahora cada cuadrante es un tablero de $2^k \times 2^k$ con exactamente un cuadrado faltante, y la HI lo cubre.
+
+![Tablero de 2^(k+1) dividido en cuatro cuadrantes de 2^k con un cuadrado quitado y un tromino central](adjuntos/Tablero%202%20a%20la%20k%20m%C3%A1s%201%20dividido%20en%20cuatro%20cuadrantes.png)
+
+> [!example]- Transcripción de la imagen
+> - Un tablero de lado $2^k + 2^k = 2^{k+1}$, dividido por una cruz en cuatro cuadrantes de lado $2^k$.
+> - En el cuadrante superior izquierdo hay un cuadrado negro (el quitado).
+> - En el centro, un tromino celeste cubre una esquina de cada uno de los tres cuadrantes restantes.
+
+El truco es que la propiedad se **repite sobre piezas más chicas del mismo tipo**: eso es lo que permite aplicar la HI cuatro veces en un solo paso. Como un tablero tiene $4^k$ cuadrados, quedan $4^k - 1$ por cubrir, y $(4^k - 1)/3$ trominos.
 
 ## Preguntas de repaso
 

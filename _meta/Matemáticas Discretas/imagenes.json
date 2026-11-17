@@ -439,5 +439,54 @@
     "original": "Semestre 2/Mates-Discretas-IIC1253/Clases/21 - Ciclos.pdf#page=33",
     "destino": "Matemáticas Discretas/10-Grafos, caminos y ciclos/adjuntos/Tres grafos para ciclos hamiltonianos.png",
     "sha256": "7d1e7d36fec9b53d548d4a84250281a196b4d6aad6327edd1453e7718eaa9661"
+  },
+  {
+    "tema": "Inducción simple, fuerte y estructural",
+    "tipo": "libro",
+    "original": "Semestre 2/Mates-Discretas-IIC1253/Libros/Discretas-4ta-edicion.pdf#page=270",
+    "destino": "Matemáticas Discretas/01-Inducción simple, fuerte y estructural/adjuntos/Fichas de dominó que caen en cadena.png",
+    "sha256": "f084750c1a2bb5bb99432644061d3348a9092c0748fa2694b0f9d52b8e6042e9"
+  },
+  {
+    "tema": "Inducción simple, fuerte y estructural",
+    "tipo": "libro",
+    "original": "Semestre 2/Mates-Discretas-IIC1253/Libros/Discretas-4ta-edicion.pdf#page=289",
+    "destino": "Matemáticas Discretas/01-Inducción simple, fuerte y estructural/adjuntos/Tablero 2 a la k más 1 dividido en cuatro cuadrantes.png",
+    "sha256": "27374823752a5452250901e7959b5c5455302a2f28a22357f9b4b9daa6ac4df1"
+  },
+  {
+    "tema": "Lógica de predicados y métodos de demostración",
+    "tipo": "libro",
+    "original": "Semestre 2/Mates-Discretas-IIC1253/Libros/Discretas-4ta-edicion.pdf#page=129",
+    "destino": "Matemáticas Discretas/04-Lógica de predicados y métodos de demostración/adjuntos/Mundo de Tarski con once objetos.png",
+    "sha256": "f270b1c784044edb80c1333122801002e7101707a4e4f9b4b42db21894e2375e"
+  },
+  {
+    "tema": "Lógica de predicados y métodos de demostración",
+    "tipo": "libro",
+    "original": "Semestre 2/Mates-Discretas-IIC1253/Libros/Discretas-4ta-edicion.pdf#page=161",
+    "destino": "Matemáticas Discretas/04-Lógica de predicados y métodos de demostración/adjuntos/Diagramas de un silogismo con círculos.png",
+    "sha256": "7e5e1f65c9a185cbe99df7e7ff3c4778e7d331223981e79ef628329cfe388c68"
+  },
+  {
+    "tema": "Teoría de conjuntos",
+    "tipo": "libro",
+    "original": "Semestre 2/Mates-Discretas-IIC1253/Libros/Discretas-4ta-edicion.pdf#page=392",
+    "destino": "Matemáticas Discretas/05-Teoría de conjuntos/adjuntos/Diagrama de Venn de tres conjuntos con ocho regiones.png",
+    "sha256": "646c0f7e0ff8d5bb60a3abcddaae00beb5570a27587d42deb1db0d34cfe340aa"
+  },
+  {
+    "tema": "Teoría de conjuntos",
+    "tipo": "libro",
+    "original": "Semestre 2/Mates-Discretas-IIC1253/Libros/Discretas-4ta-edicion.pdf#page=364",
+    "destino": "Matemáticas Discretas/05-Teoría de conjuntos/adjuntos/Diagramas de Venn de A no incluido en B.png",
+    "sha256": "74ce0572787f071f7b0c337997bc9f924882e5f82bd324be2e6357f8c46d0963"
+  },
+  {
+    "tema": "Teoría de conjuntos",
+    "tipo": "libro",
+    "original": "Semestre 2/Mates-Discretas-IIC1253/Libros/Discretas-4ta-edicion.pdf#page=364",
+    "destino": "Matemáticas Discretas/05-Teoría de conjuntos/adjuntos/Cadena de conjuntos Z contenido en Q contenido en R.png",
+    "sha256": "93e837c445232828b6924a3f0be294103e98470afa7c466800c56969226978ae"
   }
 ]

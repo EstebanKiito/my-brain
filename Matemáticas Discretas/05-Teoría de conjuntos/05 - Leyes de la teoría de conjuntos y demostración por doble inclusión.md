@@ -53,6 +53,22 @@ $$x \in A \setminus (B \cup C) \iff x \in A \wedge \neg(x \in B \vee x \in C) \i
 
 Se usan como lemas: $A \subseteq A \cup B$, $A \cap B \subseteq A$, $A \subseteq B \iff A \cup B = B \iff A \cap B = A$, y $A \cup B \subseteq C \iff (A \subseteq C \wedge B \subseteq C)$.
 
+## Refutar con un diagrama de regiones
+
+Para mostrar que una igualdad es falsa conviene un **contraejemplo numérico**. Con tres conjuntos, se numeran las ocho regiones del diagrama de Venn y se reparten números entre ellas.
+
+![Diagrama de Venn de A, B y C con regiones numeradas del 1 al 8](adjuntos/Diagrama%20de%20Venn%20de%20tres%20conjuntos%20con%20ocho%20regiones.png)
+
+> [!example]- Transcripción de la imagen
+> - Tres círculos $A$, $B$ y $C$ dentro del universo $U$. Región 1: solo $A$; 2: $A \cap B$ sin $C$; 3: solo $B$; 4: $A \cap C$ sin $B$; 5: $A \cap B \cap C$; 6: $B \cap C$ sin $A$; 7: solo $C$; 8: fuera de los tres círculos.
+
+Se quiere decidir si $(A \setminus B) \cup (B \setminus C) = A \setminus C$. Con $A = \{1, 2, 4, 5\}$, $B = \{2, 3, 5, 6\}$ y $C = \{4, 5, 6, 7\}$ (cada número es una región de la figura):
+
+- $(A \setminus B) \cup (B \setminus C) = \{1, 4\} \cup \{2, 3\} = \{1, 2, 3, 4\}$,
+- $A \setminus C = \{1, 2\}$.
+
+Son distintos, así que la igualdad es falsa. Un contraejemplo más económico: $A = C = \{4\}$ y $B = \emptyset$ da $\{4\}$ en un lado y $\emptyset$ en el otro.
+
 ## Preguntas de repaso
 
 > [!question]- ¿Cuándo conviene la doble inclusión y cuándo la cadena de equivalencias?

@@ -57,6 +57,19 @@ Con $P(x)$: «$x$ es persona», $M(x)$: «$x$ es mortal» y la constante $s$ (S�
 
 Como el conjunto con la negación de la conclusión es inconsistente, la conclusión es consecuencia lógica.
 
+## Verificar un silogismo con diagramas
+
+Los argumentos con «todos» y «ninguno» se pueden comprobar dibujando círculos. Sea el argumento: «Todos los seres humanos son mortales. Zeus no es mortal. Luego Zeus no es un ser humano».
+
+![Círculo de seres humanos dentro del círculo de mortales, y un punto Zeus fuera del círculo de mortales](adjuntos/Diagramas%20de%20un%20silogismo%20con%20c%C3%ADrculos.png)
+
+> [!example]- Transcripción de la imagen
+> - A la izquierda (premisa mayor): un círculo «seres humanos» dentro del círculo «mortales».
+> - A la derecha (premisa menor): un círculo «mortales» con el punto «Zeus» fuera de él.
+> - Al combinar ambos diagramas, Zeus queda fuera de «mortales» y por tanto fuera de «seres humanos».
+
+La conclusión es verdadera siempre que las premisas lo sean: el argumento es válido. Es la regla *modus tollens* aplicada a $\forall x\,(H(x) \to M(x))$ y $\neg M(z)$.
+
 ## Refutar un argumento
 
 Un argumento **no** es válido si existe una interpretación que satisface todas las premisas y falla la conclusión. Ejemplo: «Todos los albos son borrachos. Algunos cruzados no son borrachos. No hay hinchas cruzados y albos a la vez. Luego ningún cruzado es borracho.» Con dominio $\{1, 2, 3, 4\}$, $A = \{1\}$, $B = \{1, 2, 3\}$, $C = \{3, 4\}$ las premisas se cumplen (el $4$ es cruzado y no borracho; nadie es albo y cruzado), pero el $3$ es cruzado y borracho: la conclusión falla.

@@ -50,6 +50,27 @@ La pregunta «¿son equivalentes $\forall x\,\exists y\,(x \le y)$ y $\exists x\
 
 Una sola interpretación que satisfaga una y no la otra prueba que **no** son equivalentes.
 
+## Un ejemplo visual: el mundo de Tarski
+
+Una interpretación finita se puede dibujar. En el **mundo de Tarski** el dominio son objetos sobre una cuadrícula y los predicados son su forma, su color y su posición.
+
+![Cuadrícula con once objetos a a k: triángulos, cuadrados y círculos de color azul, gris y negro](adjuntos/Mundo%20de%20Tarski%20con%20once%20objetos.png)
+
+> [!example]- Transcripción de la imagen
+> - Cuadrícula de $5 \times 5$ con once objetos, de arriba hacia abajo: fila 1, $a$ (triángulo azul) y $b$ (círculo negro); fila 2, $c$ (triángulo azul) y $d$ (círculo gris); fila 3, $e$ (cuadrado azul) y $f$ (círculo gris); fila 4, $g$ (triángulo azul), $h$ (cuadrado negro) e $i$ (círculo gris); fila 5, $j$ (cuadrado negro) y $k$ (círculo gris).
+> - Predicados: $\mathrm{Triangulo}$, $\mathrm{Cuadrado}$, $\mathrm{Azul}$, $\mathrm{Gris}$ y $\mathrm{DerechaDe}(x, y)$ («$x$ está en una columna más a la derecha que $y$»).
+
+Se evalúan cuatro oraciones sobre este dominio:
+
+| Oración | Valor | Por qué |
+|---|---|---|
+| $\forall t\,(\mathrm{Triangulo}(t) \to \mathrm{Azul}(t))$ | verdadera | los triángulos $a, c, g$ son azules |
+| $\forall x\,(\mathrm{Azul}(x) \to \mathrm{Triangulo}(x))$ | falsa | $e$ es azul y no es triángulo (contraejemplo) |
+| $\exists y\,(\mathrm{Cuadrado}(y) \wedge \mathrm{DerechaDe}(d, y))$ | verdadera | los cuadrados $e$ y $h$ están en columnas a la izquierda de $d$ |
+| $\exists z\,(\mathrm{Cuadrado}(z) \wedge \mathrm{Gris}(z))$ | falsa | los cuadrados son $e$ (azul), $h$ y $j$ (negros): ninguno es gris |
+
+Un $\forall$ se refuta con **un** objeto que falla; un $\exists$ se prueba con **un** testigo y se refuta mirando **todos** los objetos.
+
 ## Interpretaciones que distinguen estructuras
 
 Un uso clásico es escribir oraciones que sean verdaderas en una estructura y falsas en otra. Sobre el símbolo $<$:

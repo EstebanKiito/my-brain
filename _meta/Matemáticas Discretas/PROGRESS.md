@@ -5,11 +5,11 @@ Rama: `migrar/matematicas-discretas`. Un commit por tema. Antes de cada commit s
 | # | Tema | Carpeta | Estado | Notas | Imágenes |
 |---|---|---|---|---|---|
 | 0 | Infraestructura (`_meta/Matemáticas Discretas/`) | `_meta/` | ✅ hecho | – | – |
-| 1 | Inducción simple, fuerte y estructural | `01-Inducción simple, fuerte y estructural/` | ✅ hecho | 8 + índice | 1 |
+| 1 | Inducción simple, fuerte y estructural | `01-Inducción simple, fuerte y estructural/` | ✅ hecho | 8 + índice | 3 |
 | 2 | Lógica proposicional y equivalencia | `02-Lógica proposicional y equivalencia/` | ✅ hecho | 9 + índice | 4 |
 | 3 | Satisfacibilidad, consecuencia y resolución | `03-Satisfacibilidad, consecuencia y resolución/` | ✅ hecho | 9 + índice | 3 |
-| 4 | Lógica de predicados y métodos de demostración | `04-Lógica de predicados y métodos de demostración/` | ✅ hecho | 9 + índice | 0 |
-| 5 | Teoría de conjuntos | `05-Teoría de conjuntos/` | ✅ hecho | 10 + índice | 2 |
+| 4 | Lógica de predicados y métodos de demostración | `04-Lógica de predicados y métodos de demostración/` | ✅ hecho | 9 + índice | 2 |
+| 5 | Teoría de conjuntos | `05-Teoría de conjuntos/` | ✅ hecho | 10 + índice | 5 |
 | 6 | Relaciones y relaciones de equivalencia | `06-Relaciones y relaciones de equivalencia/` | ✅ hecho | 9 + índice | 8 |
 | 7 | Conjunto cuociente, órdenes y elementos extremos | `07-Conjunto cuociente, órdenes y elementos extremos/` | ✅ hecho | 9 + índice | 6 |
 | 8 | Funciones y cardinalidad | `08-Funciones y cardinalidad/` | ✅ hecho | 9 + índice | 6 |
@@ -87,3 +87,4 @@ Fuentes: clases de grafos, caminos y ciclos (figuras recortadas de las diapositi
 - ℹ️ **Ayudantías 10 y 11 repiten ejercicios.** Los ejercicios de ancho (A10.3 y A11.1) son idénticos; el de coloración (A10.2) es el del examen 2022-1. Las demostraciones del ciclo de largo al menos raíz de k y del ancho 2 se reescribieron más cuidadosamente que en la solución.
 - ℹ️ **Sin ejercicios de árboles.** Los ejercicios de árboles (A11.3 y exámenes 2016-2, 2021-2) quedan para el tema 11.
 - **2026-11-17 · Gestión del curso y cierre.** Fuente: la clase de introducción (programa, evaluación, motivación de Königsberg) y la distribución por prueba del banco de ejercicios. Mapa final del ramo (`_Índice.md`).
+- **2026-11-17 · Figuras adicionales (temas 01, 04 y 05).** Del libro de Epp: fichas de dominó y tablero con trominos (01), mundo de Tarski y diagramas de un silogismo (04), Venn de tres conjuntos con regiones numeradas, $A \not\subseteq B$ y la cadena $\mathbb{Z} \subseteq \mathbb{Q} \subseteq \mathbb{R}$ (05). Se agregó una sección con ejemplo en cada nota correspondiente (trominos verificados con un embaldosado recursivo en Python; evaluación del mundo de Tarski y el contraejemplo de Venn recalculados).
